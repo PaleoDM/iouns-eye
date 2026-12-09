@@ -1,13 +1,15 @@
 # Ioun's Eye — Codex Index
 <!-- Auto-generated. Do not edit manually. Run `npm run index` to regenerate. -->
-<!-- Last updated: 2026-11-18 -->
+<!-- Last updated: 2026-12-09 -->
 
-## NPCs (216)
+## NPCs (218)
 - `aggie` Aggie — alive | Minor Dwarven Baron
 - `alon-bardoof` Alon Bardoof — alive | First Chair, Glamour District Symphony Orchestra
+- `amaci-da-pinci` Amaci da Pinci — alive | da Pinci Boss
 - `ambrosia` Ambrosia — alive | Guardian of the Restful Lily | [ishetar-2]
 - `arianna-wintar` Arianna Margaster Wintar — imprisoned | High Magister of Kalari
 - `asger` Asger — unknown | Edith's Twin | [hatchlight]
+- `auntie-thrift` Auntie Thrift — alive | Landlady of Flapjack's Flophouse
 - `badger-goldenmantle` Badger Goldenmantle — alive
 - `bertie-gristle` Bertie Gristle — alive | Stablemaster
 - `bessa` Bessa — dead | Headservant of Manor Harsk | [ishetar-2]
@@ -220,7 +222,7 @@
 - `zeke` Zeke — alive
 - `zoink` Zoink — alive | Banker | [ishetar-2]
 
-## Locations (92)
+## Locations (93)
 - `ahanabai` Ahanabai — region | [ishetar-2]
 - `aroiinae` Aroiinae — city | [ishetar-2]
 - `ashen-chapel` Ashen Chapel — building | [rifthaven-online]
@@ -240,6 +242,7 @@
 - `emerald-crescent` Emerald Crescent — wilderness | Kalari
 - `farrowfield` Farrowfield — city | Cradle of Conflict | [skt]
 - `firewatch-island` Firewatch Island — city | Ekkorai | [ishetar-2]
+- `flapjacks-flophouse` Flapjack's Flophouse — building | rifthaven
 - `folio-row` Folio Row — district | rifthaven
 - `gemheart` Gemheart District — district | [rifthaven-online, rifthaven-2]
 - `glamour-district` Glamour District — district | [rifthaven-online, rifthaven-2]
@@ -314,7 +317,7 @@
 - `widow-crane-rookery` Widow Crane Rookery — building
 - `witherwind` Witherwind — district | rifthaven
 
-## Factions (37)
+## Factions (38)
 - `aquatic-conclave` Aquatic Peoples Conclave — political | active | [ishetar-2]
 - `arsons-of-anarchy` Arsons of Anarchy — religious | active | [head-hunters]
 - `celestial-seed` Celestial Seed — secret | active | [ishetar-2]
@@ -349,6 +352,7 @@
 - `the-orlovs` The Orlovs — political | active
 - `restful-lily-faction` The Restful Lily — religious | active | [ishetar-2]
 - `third-act` The Third Act — secret | active | [rifthaven-2]
+- `vault-of-the-written-word` The Vault of the Written Word — religious | active | [rifthaven-2]
 - `thornsong` Thornsong Court — secret | active | [ishetar-2]
 - `turquoise-timber-trust` Turquoise Timber Trust — commercial | active | [ishetar-2]
 - `vegepygmy-people` Vegepygmy People — political | active | [ishetar-2]

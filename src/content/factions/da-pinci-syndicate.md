@@ -5,7 +5,7 @@ status: active
 headquarters: rifthaven
 campaigns: [rifthaven-2]
 tags: [crime-family, extortion, crustacean-themed, organized-crime]
-related: [rifthaven, rifthaven-2, ralo-battaglia, aletheia-procedure, nonna-battaglia, sage, lonnie-da-pinci, renzo-corvi, rifthaven-2-session-01, rifthaven-2-session-06, rifthaven-2-session-07, gatitos, stella-corvi, rifthaven-2-session-09, rifthaven-2-session-10]
+related: [rifthaven, rifthaven-2, ralo-battaglia, aletheia-procedure, nonna-battaglia, sage, lonnie-da-pinci, renzo-corvi, rifthaven-2-session-01, rifthaven-2-session-06, rifthaven-2-session-07, gatitos, stella-corvi, rifthaven-2-session-09, rifthaven-2-session-10, rifthaven-2-session-19, amaci-da-pinci]
 ---
 
 A Rifthaven crime family with a crustacean naming convention. The syndicate operates by **squeezing locals and businesses just the right amount** — never enough to provoke a serious response, just enough to keep the city's inertia working in their favor.
@@ -30,3 +30,8 @@ Ralo was also present when the crew killed four Gatitos at the **Lamplighter Mar
 
 - **Lonnie "Lobster" da Pinci** — deceased mid-tier boss; killed shortly before the events of *Knaves and Knights*
 - **Ralo Battaglia** — current mid-level goon, under pressure to step up
+- **Amaci da Pinci** — a boss with claws and a back room at a da Pinci tiki bar; charged Ralo with the Gatito alliance
+
+## Knaves and Knights, Session 19
+
+**Ralo** staged the crew's fake Mortmain meeting at a da Pinci bar, a tacky underwater tiki bar full of bad coral, so the family's thugs would carry the word. Then **Amaci da Pinci** had him brought to the back room. Six weeks after Lonnie's death, Amaci wanted Ralo stepping in, and settled for a promise. Ralo will deliver an alliance between the da Pincis and the **Gatitos**. In return the family gave him up to four lackeys, and Amaci will look away if Ralo uses them for his own business.

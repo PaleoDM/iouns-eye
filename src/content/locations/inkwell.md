@@ -5,7 +5,7 @@ region: rifthaven
 campaigns:
   - rifthaven-2
 tags: [the-manifesto, bohemian, crew-property, bastion, serpents-den]
-related: [house-sorvellan, vendris-sorvellan, lady-sorvellan, folio-row, silver-serpent, quill-bill, olivier, sylvara, milo-lafite-margeaux, garran, ralo-battaglia, lucien, astrid, rifthaven, rifthaven-2, rifthaven-2-session-04, rifthaven-2-session-05, rifthaven-2-session-06, rifthaven-2-session-12, rifthaven-2-session-17, pellam-quire, rifthaven-2-session-18, stardust]
+related: [house-sorvellan, vendris-sorvellan, lady-sorvellan, folio-row, silver-serpent, quill-bill, olivier, sylvara, milo-lafite-margeaux, garran, ralo-battaglia, lucien, astrid, rifthaven, rifthaven-2, rifthaven-2-session-04, rifthaven-2-session-05, rifthaven-2-session-06, rifthaven-2-session-12, rifthaven-2-session-17, pellam-quire, rifthaven-2-session-18, stardust, rifthaven-2-session-19]
 ---
 
 ## Description
@@ -31,3 +31,7 @@ Olivier made good on the introduction, and the aether crystal is now a fixture o
 ## Knaves and Knights, Session 18
 
 **Stardust** flew the crew's cart home from Mortmain's estate and set it down in front of the shop.
+
+## Knaves and Knights, Session 19
+
+**Pellam Quire**'s note was waiting on the planning table in the morning, with the crew's pay. **Lucien** forged the bill of sale here, from a copy of *Intermediate Numismatics* bought in the district.

@@ -8,7 +8,7 @@ campaigns:
   - rifthaven-2
 first_appearance: "Knaves and Knights, Session 5"
 tags: [ink-spirit, house-spirit, rhymes, serpents-den]
-related: [silver-serpent, tabula-rasa, inkwell, lucien, milo-lafite-margeaux, garran, ralo-battaglia, astrid, olivier, house-ondorel, rifthaven, rifthaven-2, rifthaven-2-session-05, rifthaven-2-session-06, rifthaven-2-session-08, thrall, rifthaven-2-session-12, widow-cranes]
+related: [silver-serpent, tabula-rasa, inkwell, lucien, milo-lafite-margeaux, garran, ralo-battaglia, astrid, olivier, house-ondorel, rifthaven, rifthaven-2, rifthaven-2-session-05, rifthaven-2-session-06, rifthaven-2-session-08, thrall, rifthaven-2-session-12, widow-cranes, rifthaven-2-session-19, pellam-quire]
 ---
 
 A small ink spirit who speaks only in rhyming couplets, released when **Lucien** uncorked an inky blue vial on the mantle of the crew's **Inkwell** shophouse. It refused to give its true name, since names have power, so Lucien dubbed it Quill Bill.
@@ -26,3 +26,7 @@ As **Olivier** departed, Quill Bill came in with a little rhyme and suggested th
 ## Knaves and Knights, Session 12
 
 Wrote down and translated the old Goliath song **Olivier** sang by ear, giving the crew the widow cranes' life cycle and the legend of the Widowmaker.
+
+## Knaves and Knights, Session 19
+
+When **Ralo** put on his reading glasses to read **Pellam Quire**'s note, Quill Bill remarked that they made him look downright respectable.

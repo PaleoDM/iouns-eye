@@ -8,7 +8,7 @@ campaigns:
   - rifthaven-2
 first_appearance: "Knaves and Knights, Session 7"
 tags: [crime-family, gatito, tabaxi, glamour, fixer, the-songbird]
-related: [gatitos, renzo-corvi, lonnie-da-pinci, da-pinci-syndicate, ralo-battaglia, lucien, astrid, donna-bella, lamplighter-market, la-marginalia, tabula-rasa, rifthaven, rifthaven-2, rifthaven-2-session-07, rifthaven-2-session-09, rifthaven-2-session-10]
+related: [gatitos, renzo-corvi, lonnie-da-pinci, da-pinci-syndicate, ralo-battaglia, lucien, astrid, donna-bella, lamplighter-market, la-marginalia, tabula-rasa, rifthaven, rifthaven-2, rifthaven-2-session-07, rifthaven-2-session-09, rifthaven-2-session-10, rifthaven-2-session-19, amaci-da-pinci]
 ---
 
 Wife of **Renzo "Basta" Corvi**, and **Gatito** by blood. Born Stella Gatito, third daughter of a second aunt. Not important, by her own account, but important enough that the lifestyle comes with obligations to the family.
@@ -48,3 +48,7 @@ Ralo had promised to come back with something she could use to save herself from
 Then the hairpin. Poisoned, and in his neck before he could move. She crossed the room, put her claws to his cheek, and told him he should really go see **DB** before it was too late. The Gatitos sent the message. The regards were DB's own.
 
 Then she unclasped the pearls, and the seam holding her together came apart, and what fell was a pile of rags. Whatever was in that room, the woman herself was not.
+
+## Knaves and Knights, Session 19
+
+**Ralo** passed on her speakeasy for the crew's staged meeting, since the last time they saw her she put a poisoned hairpin in his neck. **Amaci da Pinci** calls Lonnie's death the unpleasantness with Mrs. Gatito.

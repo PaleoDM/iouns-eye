@@ -5,7 +5,7 @@ status: active
 headquarters: rifthaven
 campaigns: [rifthaven-2]
 tags: [crime-family, feline-themed, organized-crime, rivals]
-related: [rifthaven, rifthaven-2, da-pinci-syndicate, renzo-corvi, stella-corvi, lonnie-da-pinci, ralo-battaglia, lamplighter-market, rifthaven-2-session-06, rifthaven-2-session-07, rifthaven-2-session-09, rifthaven-2-session-10]
+related: [rifthaven, rifthaven-2, da-pinci-syndicate, renzo-corvi, stella-corvi, lonnie-da-pinci, ralo-battaglia, lamplighter-market, rifthaven-2-session-06, rifthaven-2-session-07, rifthaven-2-session-09, rifthaven-2-session-10, rifthaven-2-session-19, amaci-da-pinci]
 ---
 
 A Rifthaven crime family and the chief rivals of the **da Pinci Crime Syndicate**. Cat people, against the da Pincis' crustaceans. They run a good deal of the rift-side district around the **Lamplighter Market**, including the fish market itself.
@@ -35,3 +35,7 @@ A da Pinci was there when it happened, and the Gatitos will learn that.
 They sent **Stella** to **Ralo** with a message, or sent something wearing her.
 
 They are unhappy. One of his crew went into her mind and one of them took her pearls, and by their count Ralo has now let two chances at a truce die. They are beginning to wonder whether the **da Pincis** are self-sabotaging on purpose.
+
+## Knaves and Knights, Session 19
+
+**Amaci da Pinci** told **Ralo** the Gatito alliance had been the family's chance to bury the bad blood. Ralo said he could fix a fence, and Amaci charged him with delivering an alliance between the da Pincis and the Gatitos.
