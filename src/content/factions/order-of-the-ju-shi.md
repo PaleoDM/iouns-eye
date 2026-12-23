@@ -27,4 +27,4 @@ With five days left before the Order reported, the crew planted a forged bill of
 
 ## Knaves and Knights, Session 20
 
-The monk working **Severin Mortmain**'s parties goes by Ghost. She was passing charcuterie with the servants on the lawn, and later headed through the shadows for his study. **Astrid** and **Lucien** had just left the forged bill of sale, the real signet ring and a letter from **Gianmarco Vam Pince** in his book-box for the Order to find. Astrid also planted a hair dyed to match Ghost's.
+The monk working **Severin Mortmain**'s parties is **Ghost**. She was passing charcuterie with the servants on the lawn, and later headed through the shadows for his study. **Astrid** and **Lucien** had just left the forged bill of sale, the real signet ring and a letter from **Gianmarco Vam Pince** in his book-box for the Order to find. Astrid also planted a hair dyed to match Ghost's.

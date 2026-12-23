@@ -9,7 +9,7 @@ campaigns:
   - rifthaven-2
 first_appearance: "Knaves and Knights, Session 17"
 tags: [coinwright, mark, the-one-ring-job]
-related: [pellam-quire, tusk, bertie-gristle, dahlia, house-of-coinwrights, order-of-the-ju-shi, milo-lafite-margeaux, ralo-battaglia, lucien, astrid, garran, rifthaven, rifthaven-2, rifthaven-2-session-17, rifthaven-2-session-18, aggie, stardust, rifthaven-2-session-19, flapjacks-flophouse, auntie-thrift, rifthaven-2-session-20, hendrika-vos, gianmarco-vam-pince, vam-pinces]
+related: [pellam-quire, tusk, bertie-gristle, dahlia, house-of-coinwrights, order-of-the-ju-shi, milo-lafite-margeaux, ralo-battaglia, lucien, astrid, garran, rifthaven, rifthaven-2, rifthaven-2-session-17, rifthaven-2-session-18, aggie, stardust, rifthaven-2-session-19, flapjacks-flophouse, auntie-thrift, rifthaven-2-session-20, hendrika-vos, gianmarco-vam-pince, vam-pinces, ghost]
 ---
 
 An old elf with thinning hair, and a senior Coinwright. He wears his signet ring every waking hour, with a falcon on the seal, and he is warded against charm. At night he gives the ring to his special pet, **Tusk**.

@@ -9,7 +9,7 @@ in_game_date: "5th of Moradin, 1130"
 arc_name: "The One Ring Job"
 vtt_campaign_id: "559871a1-573f-4367-9a16-5a3117a19840"
 tags: [session-twenty, the-one-ring-job, order-of-the-ju-shi, heist, vam-pinces, da-pinci-syndicate]
-related: [rifthaven-2, milo-lafite-margeaux, garran, ralo-battaglia, lucien, astrid, severin-mortmain, bertie-gristle, hendrika-vos, gianmarco-vam-pince, vam-pinces, amaci-da-pinci, da-pinci-syndicate, order-of-the-ju-shi, donna-bella, nonna-battaglia, rj, thrall, inkwell, rifthaven]
+related: [rifthaven-2, milo-lafite-margeaux, garran, ralo-battaglia, lucien, astrid, severin-mortmain, bertie-gristle, hendrika-vos, gianmarco-vam-pince, vam-pinces, amaci-da-pinci, da-pinci-syndicate, order-of-the-ju-shi, ghost, donna-bella, nonna-battaglia, rj, thrall, inkwell, rifthaven]
 ---
 
 We opened on the 5th of Moradin with one piece of the job left. The second copy of the forgery had to go in the book-box in Mortmain's study. Ralo was due at the manor that evening to carve for Mortmain's private circle, and Milo was welcome as his sommelier. Garran would come along as Sal Goodman. While everyone was busy watching Ralo, Lucien and Astrid would take the signet ring and slip into the house.
