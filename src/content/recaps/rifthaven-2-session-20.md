@@ -1,0 +1,43 @@
+---
+name: "Rifthaven: Knaves and Knights Session 20 — December 22nd, 2026"
+campaign: rifthaven-2
+session_number: 20
+session_date: "December 22nd, 2026"
+author: PaleoDM
+recap_type: dm
+in_game_date: "5th of Moradin, 1130"
+arc_name: "The One Ring Job"
+vtt_campaign_id: "559871a1-573f-4367-9a16-5a3117a19840"
+tags: [session-twenty, the-one-ring-job, order-of-the-ju-shi, heist, vam-pinces, da-pinci-syndicate]
+related: [rifthaven-2, milo-lafite-margeaux, garran, ralo-battaglia, lucien, astrid, severin-mortmain, bertie-gristle, hendrika-vos, gianmarco-vam-pince, vam-pinces, amaci-da-pinci, da-pinci-syndicate, order-of-the-ju-shi, donna-bella, nonna-battaglia, rj, thrall, inkwell, rifthaven]
+---
+
+We opened on the 5th of Moradin with one piece of the job left. The second copy of the forgery had to go in the book-box in Mortmain's study. Ralo was due at the manor that evening to carve for Mortmain's private circle, and Milo was welcome as his sommelier. Garran would come along as Sal Goodman. While everyone was busy watching Ralo, Lucien and Astrid would take the signet ring and slip into the house.
+
+Bertie met the cart in freshly polished goggles and thanked Blade Master Ralo for coming. Sal was not on the invitation, and this was a tight group. Ralo, still under his vow of silence, walked Sal over and pointed out how sharp his jawline was. Bertie would never question an eye like that. On the lawn, the Ju-Shi monk was passing charcuterie with the servants. Her name is Ghost. The last guests arrived in a palanquin carried by four chulls, which are big crab people with tentacles for beards. Out came a tall, pale squid person in wizard's robes and a large conch shell with eyes in it.
+
+Bertie moved the ash aside with magic, and there was a stair under the burned stables. On the way down, a woman with a spellbook and hair that stood straight up slipped and fell into Milo's arms. Milo thought nothing of it. Garran and Ralo had heard her whisper a spell, and they smelled burning keratin. Hair and fingernails smell like that, and so do hooves.
+
+The cellar was half bar and half workshop, with wax molds everywhere and a cauldron of lard on a low simmer. Mortmain asked Milo what Ralo drank. Milo asked for chartreuse, which is made by silent monks, and Mortmain had some. The squid person had looked into Sal and found surprisingly little dirt. Sal said he handled the transport and security of valuable merchandise. He learned that Mortmain had been courting the conch's business for some time, and that Sal was there to lend his jawline. Sal had no idea what that meant. Over the squid person's shoulder he saw a hog laid out with an apple in its mouth. Somebody had started stretching a human face over it.
+
+Lucien and Astrid walked in through the servants' entrance in the house livery, with a basket of fresh flowers to arrange. Detect Magic showed them a wall sconce rigged to shoot fire, and Astrid found the switch for it in the molding. She mapped every trap so they could reset them on the way out. The study door had a glyph under the keyhole. Lucien decided there was no basis for that door to be locked or trapped, and a silent Dispel Magic took care of both. Before they went in, Astrid made him eat a piece of cheese with her and cast Find Traps. The cheese is not part of the spell. Even Mortmain's own chair was trapped.
+
+Mortmain gave Ralo a roast turkey to warm up on. Ralo peeled back the skin, cut the breast away, and turned the bird into a pterodactyl. Mortmain set it out on a table like a museum piece. Then he had a great block of rendered fat brought in.
+
+He stood on one pedestal and put Sal on the other. Ralo was to carve Mortmain as a younger man, with Sal's jawline and maybe his pecs too. If Ralo needed a pound of flesh, there were plenty of blades. Ralo posed Sal on a stool and cut some of his hair off. Then the woman with the spellbook cast a ritual over the pterodactyl. The meat turned to sinew and real skin. It stretched its wings and bowed to Ralo. Mortmain was thrilled. "And the best part is, I won't even have to cut out your tongue."
+
+Lucien trusted the ring and slid the box off the shelf. No alarm went off that he could tell, but a stone stair opened up behind the mantel. The box had an ordinary lock on it, and he picked it. Inside was a single letter in cipher, with the seal already broken. It was keyed to Intermediate Numismatics. Lucien had guessed the right book. The letter came from a Gianmarco Vam Pince, who had heard promising reports of Blade Master Ralo. Mortmain could offer up to a hundred platinum to keep Ralo around until they could kidnap him. Archmage Hendrika Vos was coming to test whether the carvings could be brought to life. If they could, Mortmain would get a new body and a nice vacation off the continent, whatever the Order decided.
+
+Astrid sent it all downstairs by message. She told Ralo they were planning to kidnap him, and he was carving Mortmain a new body. For once, Ralo said, he was not one step behind. Garran got the archmage's name. He told Astrid this was the worst party ever, and to please hurry.
+
+Milo made a scene about the chartreuse. He was getting notes of small talk, and he believed one of the monks had spoken while making it. The woman with the spellbook came over to calm him down, and she was Hendrika Vos. She was sure they had met in some nocturnal circle. Milo was a vampire for nearly five centuries. She asked whether he was kindred, and he let out a very loud sigh. He was almost handsome enough to keep, she said, and she could use a thrall for a century or so. Milo has a thrall at home. He told her thralls are the best of us, and he could never live up to it. She let it go.
+
+Ralo jumped all over that block of fat, and nobody doubted he was giving it his best. Voices in the conch were talking in Thieves' Cant, which Ralo speaks. They thought he might actually pull it off. They would pay him the hundred platinum and steal it back once he was locked up. Mortmain wanted Sal's jaw exactly, and getting it would have meant cutting him. Ralo measured Mortmain's jaw instead and kept going. He finished with a bulge that was borderline a codpiece. Three axolotls tumbled out of the conch and offered to hire him for a year. Ralo held out his hand for a tip, and they gave him a platinum. While Mortmain admired his own face, Ralo molded the feet into the pedestal, in case Vos ever brought it to life.
+
+Upstairs, the forgery went into the box beside the letter. They were in the same cipher, and the letter made the forgery look real. The ring went in too, so the alarm would not go off on whoever came looking. Astrid planted a hair she had dyed to match Ghost's. They closed the hidden stair and locked the study behind them, and Lucien turned them both invisible. Ghost was already coming down the hall through the shadows, headed for the study. Astrid cast Pass without Trace, and they slipped past her.
+
+Ralo's work was done, and he was taking his business elsewhere. Mortmain begged him to finish. The axolotls told him Vos could handle the rest. The squid person promised that the family would take care of him, and cast a spell on him. Mortmain went rigid and agreed to all of it. For a moment the squid disguise flickered, and Garran and Ralo saw a mind flayer. The axolotls walked the crew out and asked for a calling card. Ralo wanted to kidnap them before they could kidnap him. The crew talked him out of it.
+
+There was a price on Ralo's head, and he figured his boss ought to know. Amaci poured him a drink and told him the Vam Pinces had split from the da Pincis over seven generations ago. "It's a family of vampire crabs." Everyone had thought they were dormant or extinct, and their return explained a lot of recent moves against the family. Amaci offered Ralo a fat bonus or less heat on his crew. Ralo took it for the crew. In exchange, a visitor would come in the morning with a job, and he could not say no. Ralo has picked his four lackeys. The pufferfish is the goon, the tortle is the brains, and the other two are a halfling and a goliath.
+
+The visitor was a dwarven woman in a power suit with a briefcase. Ralo would have offered her tea, but they had used it all on a crafts project. She was the principal at RJ's school, and Ralo's mother had sent her. There was a field trip to the archaeological district, and it could be dangerous. Donna Bella had backed out of chaperoning and tried to send someone who was not an authorized guardian. The principal let slip that it was a man. She said RJ speaks of Ralo often, and Ralo believed it. We leave our scoundrels there, with Ralo planning a meat tray for the kids.

@@ -7,7 +7,7 @@ campaigns:
   - rifthaven-2
 first_appearance: "Knaves and Knights, Session 7"
 tags: [family, da-pinci, estranged]
-related: [ralo-battaglia, rj, stella-corvi, da-pinci-syndicate, rifthaven, rifthaven-2, rifthaven-2-session-07, rifthaven-2-session-09]
+related: [ralo-battaglia, rj, stella-corvi, da-pinci-syndicate, rifthaven, rifthaven-2, rifthaven-2-session-07, rifthaven-2-session-09, rifthaven-2-session-20]
 ---
 
 **Ralo Battaglia**'s separated wife and **RJ**'s mother. Goes by DB.
@@ -23,3 +23,7 @@ Stella told Ralo she would pass along that he was still thinking about her.
 ## Knaves and Knights, Session 9
 
 **Stella** brought **Ralo** the **Gatitos**' message, and then one of her own account. The regards were DB's. Ralo was told to go and see her before it was too late.
+
+## Knaves and Knights, Session 20
+
+She had volunteered to chaperone **RJ**'s school field trip to the archaeological district, and backed out. She tried to send a man in her place who was not an authorized guardian.

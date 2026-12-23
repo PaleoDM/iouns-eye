@@ -9,7 +9,7 @@ campaigns:
   - rifthaven-2
 first_appearance: "Knaves and Knights, Session 17"
 tags: [coinwright, mark, the-one-ring-job]
-related: [pellam-quire, tusk, bertie-gristle, dahlia, house-of-coinwrights, order-of-the-ju-shi, milo-lafite-margeaux, ralo-battaglia, lucien, astrid, garran, rifthaven, rifthaven-2, rifthaven-2-session-17, rifthaven-2-session-18, aggie, stardust, rifthaven-2-session-19, flapjacks-flophouse, auntie-thrift]
+related: [pellam-quire, tusk, bertie-gristle, dahlia, house-of-coinwrights, order-of-the-ju-shi, milo-lafite-margeaux, ralo-battaglia, lucien, astrid, garran, rifthaven, rifthaven-2, rifthaven-2-session-17, rifthaven-2-session-18, aggie, stardust, rifthaven-2-session-19, flapjacks-flophouse, auntie-thrift, rifthaven-2-session-20, hendrika-vos, gianmarco-vam-pince, vam-pinces]
 ---
 
 An old elf with thinning hair, and a senior Coinwright. He wears his signet ring every waking hour, with a falcon on the seal, and he is warded against charm. At night he gives the ring to his special pet, **Tusk**.
@@ -33,3 +33,11 @@ That night **Astrid** overheard him with **Bertie Gristle** at the burned stable
 **Lucien** forged a bill in his name for waxwork automata, assorted, bought from **Flapjack's Flophouse**. It was written in a cipher keyed to *Intermediate Numismatics*, a book from Mortmain's own study, and sealed with his real signet. In the crew's version, the souls were for his wax hounds. **Garran** hid a copy at the flophouse.
 
 **Milo** played Mortmain at a da Pinci bar, stuffy and hoity-toity, and talked wax, crystals and a deal at the flophouse with Sal Goodman where the staff and the family's thugs could hear.
+
+## Knaves and Knights, Session 20
+
+He brought **Ralo** down to the workshop under the burned stables, which is half bar and half wax works. He had Ralo carve a turkey, and then a younger Mortmain out of rendered fat, with Sal Goodman's jawline. He was thrilled when **Hendrika Vos** brought the turkey to life. "And the best part is, I won't even have to cut out your tongue."
+
+A ciphered letter in his book-box laid out the deal. If the carvings can be brought to life, **Gianmarco Vam Pince** will see him into a new body and off the continent, whatever the **Order of the Ju-Shi** decides. The cipher really was keyed to *Intermediate Numismatics*. **Lucien** and **Astrid** left the forged bill of sale and his real signet ring in the box beside the letter.
+
+Mortmain begged Ralo to finish the carving. A mind flayer disguised as a squid person cast a spell on him, and he went rigid and agreed to the family's plan.

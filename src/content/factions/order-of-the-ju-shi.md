@@ -4,7 +4,7 @@ faction_type: religious
 campaigns: [rifthaven-irl, rifthaven-online, rifthaven-2]
 status: active
 tags: [holy-order, military]
-related: [rifthaven, sir-sunder, veil, ghost, vine-ashen-bloom, aletheia-procedure, rifthaven-online-session-50, rifthaven-2, rifthaven-2-session-17, house-of-coinwrights, severin-mortmain, pellam-quire, rifthaven-2-session-18, milo-lafite-margeaux, rifthaven-2-session-19, flapjacks-flophouse, auntie-thrift, astrid, garran]
+related: [rifthaven, sir-sunder, veil, ghost, vine-ashen-bloom, aletheia-procedure, rifthaven-online-session-50, rifthaven-2, rifthaven-2-session-17, house-of-coinwrights, severin-mortmain, pellam-quire, rifthaven-2-session-18, milo-lafite-margeaux, rifthaven-2-session-19, flapjacks-flophouse, auntie-thrift, astrid, garran, rifthaven-2-session-20, lucien]
 ---
 
 The Order of the Ju-Shi is a holy military order pledged to all fourteen Prime Deities. Composed of Clerics, Paladins, and Druids, they are dedicated to fighting corrupted deities and demons. Their headquarters is in Rifthaven.
@@ -24,3 +24,7 @@ The monk was still working **Severin Mortmain**'s party as a server. She asked *
 ## Knaves and Knights, Session 19
 
 With five days left before the Order reported, the crew planted a forged bill of sale at **Flapjack's Flophouse**. **Auntie Thrift** agreed to tell the Order that a strange man had rented a room there and wanted no questions. **Astrid** let the workers catch glimpses of a fey creature, so there would be talk of extraplanar activity. The Order might be slow to connect the dots.
+
+## Knaves and Knights, Session 20
+
+The monk working **Severin Mortmain**'s parties goes by Ghost. She was passing charcuterie with the servants on the lawn, and later headed through the shadows for his study. **Astrid** and **Lucien** had just left the forged bill of sale, the real signet ring and a letter from **Gianmarco Vam Pince** in his book-box for the Order to find. Astrid also planted a hair dyed to match Ghost's.

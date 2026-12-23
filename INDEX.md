@@ -1,8 +1,8 @@
 # Ioun's Eye — Codex Index
 <!-- Auto-generated. Do not edit manually. Run `npm run index` to regenerate. -->
-<!-- Last updated: 2026-12-09 -->
+<!-- Last updated: 2026-12-23 -->
 
-## NPCs (218)
+## NPCs (220)
 - `aggie` Aggie — alive | Minor Dwarven Baron
 - `alon-bardoof` Alon Bardoof — alive | First Chair, Glamour District Symphony Orchestra
 - `amaci-da-pinci` Amaci da Pinci — alive | da Pinci Boss
@@ -80,6 +80,7 @@
 - `garabaga` GaraBaga — alive
 - `gertrude-earthenstone` Gertrude Earthenstone — alive | Proprietor of Dirty Gerty's | [ishetar-2, ishetar-og]
 - `ghost` Ghost — alive | Monk of the Ju-Shi
+- `gianmarco-vam-pince` Gianmarco Vam Pince — alive
 - `gideon` Gideon — alive | Department Chair, School of Necromancy
 - `governor-nighthill` Governor Nighthill — alive | Governor
 - `grave-dirt` Grave Dirt — dead
@@ -89,6 +90,7 @@
 - `harlan` Harlan — alive
 - `haven-harsk` Haven Harsk — alive | [ishetar-2]
 - `hedda-marchbank` Hedda Marchbank — alive | Contracted Master Abjurer
+- `hendrika-vos` Hendrika Vos — alive | Archmage
 - `inotus-rex` Inotus Rex — alive | The Necromancer King
 - `isla-harsk` Isla Harsk — alive | Lady of Manor Harsk | [ishetar-2]
 - `iymrith` Iymrith — dead | [skt]
@@ -317,7 +319,7 @@
 - `widow-crane-rookery` Widow Crane Rookery — building
 - `witherwind` Witherwind — district | rifthaven
 
-## Factions (38)
+## Factions (39)
 - `aquatic-conclave` Aquatic Peoples Conclave — political | active | [ishetar-2]
 - `arsons-of-anarchy` Arsons of Anarchy — religious | active | [head-hunters]
 - `celestial-seed` Celestial Seed — secret | active | [ishetar-2]
@@ -352,6 +354,7 @@
 - `the-orlovs` The Orlovs — political | active
 - `restful-lily-faction` The Restful Lily — religious | active | [ishetar-2]
 - `third-act` The Third Act — secret | active | [rifthaven-2]
+- `vam-pinces` The Vam Pinces — criminal | hidden | [rifthaven-2]
 - `vault-of-the-written-word` The Vault of the Written Word — religious | active | [rifthaven-2]
 - `thornsong` Thornsong Court — secret | active | [ishetar-2]
 - `turquoise-timber-trust` Turquoise Timber Trust — commercial | active | [ishetar-2]
